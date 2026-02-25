@@ -2,20 +2,20 @@ public class Vehiculos {
     //atributos
     protected String marca;
     protected  String modelo;
-    protected int velocidacMax;
+    protected int velocidaMax;
 
     //constructor 
-    public Vehiculos(String marca, String modelo, int velocidacMax){
+    public Vehiculos(String marca, String modelo, int velocidaMax){
         this.marca=marca;
         this.modelo=modelo;
-        this.velocidacMax=velocidacMax;
+        this.velocidaMax=velocidaMax;
 
     }
     //metodo
     public void mostrarInfo(){
         System.out.println("Marca  "+this.marca);
         System.out.println("Modelo  "+this.modelo);
-        System.out.println("Velocidad Maxima  "+this.velocidacMax +" km/h");
+        System.out.println("Velocidad Maxima  "+this.velocidaMax +" km/h");
     }
 
     
