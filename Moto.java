@@ -6,7 +6,7 @@ public Moto (String marca,String modelo,int velocidaMax,int cilindrada){
     super(marca, modelo, velocidaMax);
     this.cilindrada = cilindrada;
 }
-
+@Override
 //metodo
     public void mostrarInfo(){
         System.out.println("Marca  "+this.marca);
